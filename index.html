@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Gaming World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 GameZone</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p class="tag">YOUR ULTIMATE GAMING DESTINATION</p>
+    <h2>ENTER THE<br><span>GAMING WORLD</span></h2>
+    <p>Discover exciting games and explore new adventures.</p>
+    <a href="#games" class="btn">Explore Games</a>
+</section>
+
+<section class="games" id="games">
+    <h2>POPULAR GAMES</h2>
+
+    <input type="text" id="search"
+        placeholder="Search your favourite game...">
+
+    <div class="game-container">
+
+        <div class="game-card">
+            <div class="game-image racing">🏎️</div>
+            <h3>Speed Racing</h3>
+            <p>Experience exciting racing adventures.</p>
+            <button onclick="playGame('Speed Racing')">PLAY NOW</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-image adventure">⚔️</div>
+            <h3>Adventure Quest</h3>
+            <p>Explore a world full of adventures.</p>
+            <button onclick="playGame('Adventure Quest')">PLAY NOW</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-image football">⚽</div>
+            <h3>Football Stars</h3>
+            <p>Become a football champion.</p>
+            <button onclick="playGame('Football Stars')">PLAY NOW</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-image space">🚀</div>
+            <h3>Space Explorer</h3>
+            <p>Discover the mysteries of space.</p>
+            <button onclick="playGame('Space Explorer')">PLAY NOW</button>
+        </div>
+
+    </div>
+    <p id="message"></p>
+</section>
+
+<footer id="about">
+    <h2>🎮 GameZone</h2>
+    <p>Made for gamers, by gamers.</p>
+    <p>© 2026 GameZone</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
